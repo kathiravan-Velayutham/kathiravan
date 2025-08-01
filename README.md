@@ -26,9 +26,7 @@ While I'm still building my experience, I'm actively growing in:
 ---
 
 ## 📫 Let's Connect
-- 📧 Email: _[Add your new email here]_
-- 💼 Resume: _[Add Google Drive link if ready]_
-- 🧠 LinkedIn: _[Optional – if you have it]_
+- 📧 Email: kathiravanvelayutham0@gmail.com
 
 ---
 
